@@ -8,9 +8,9 @@ package com.mycompany.aritmatikaapps;
  *
  * @author Haji Ekal
  */
-public class Operation {
 
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
+public class Operation {
+    public double add (double a, double b){
+        return a+b;
     }
 }
